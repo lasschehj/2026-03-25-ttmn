@@ -1,1 +1,7 @@
 @import "tailwindcss";
+
+/* Font variables injected by next/font - required for font-sans to work */
+@theme {
+  --font-sans: var(--font-geist-sans), system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), monospace;
+}

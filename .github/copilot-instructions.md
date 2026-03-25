@@ -26,6 +26,7 @@ Use these skills for different phases of development:
 | `ux-design` | Colors, typography, layout, responsive testing |
 | `security` | Visitor threat models (stupid/knowledgeable/pentester) |
 | `nextjs-expert` | Code structure, component reuse, anti-AI-slop |
+| `finalize` | **PRE-DEPLOY** - Remove templates, placeholders, TODOs |
 | `billenkoek` | Refine skills when they need improvement |
 
 **Start here**: When rebuilding a website, load `website-rebuild` skill first. It orchestrates all other skills through a 6-phase workflow.
